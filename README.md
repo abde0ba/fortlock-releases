@@ -2,6 +2,6 @@
 
 Official Android releases of Fortlock.
 
-[Download the latest APK](https://github.com/abde0ba/fortlock-releases/releases/latest/download/fortlock.apk)
+[Download Fortlock-v1.0.5.apk](https://github.com/abde0ba/fortlock-releases/releases/download/v1.0.5/Fortlock-v1.0.5.apk)
 
 [Visit Fortlock](https://fortlock.vercel.app)
